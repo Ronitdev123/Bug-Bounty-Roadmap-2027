@@ -43,7 +43,7 @@ Bug-Bounty-Roadmap/
 
 📌 **Important:** Read and follow the files **in the same order** as listed above.
 
-check the index.md: https://github.com/alhamrizvi-cloud/Bug-Bounty-Roadmap/blob/main/index.md
+
 
 
 ## 🧭 How to Use This Roadmap (Recommended Order)
@@ -140,7 +140,7 @@ Your support motivates further updates.
 
 ## 🧑‍💻 Author
 
-Created with ❤️ by **alham**
+Created with ❤️ by **ronit**
 Offensive SEcurity Researcher
 
 > "Learn slowly. Hack deeply. Stay consistent."
