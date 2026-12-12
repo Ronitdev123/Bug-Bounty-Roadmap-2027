@@ -1,13 +1,13 @@
 
 
-# 🐞 Bug Bounty Roadmap
+#  Bug Bounty Roadmap
 
 ### From Zero to Advanced — A Practical Beginner’s Guide
 
 > A **complete, free, and structured roadmap** to learn Bug Bounty Hunting and Web Security from scratch.
 > This repository is built with **real effort, real practice, and real resources** — no fluff.
 
-## 🚀 Why This Repository?
+##  Why This Repository?
 
 Bug bounty can feel overwhelming when you’re starting out.
 There are **too many tools, too many resources, and no clear path**.
